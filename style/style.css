@@ -1,0 +1,168 @@
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "League Spartan", sans-serif;
+}
+
+.social-proof {
+  width: 100%;
+  max-width: 1000px;
+  padding: 1rem;
+}
+.social-proof__header {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.4rem;
+}
+.social-proof__title {
+  width: 80%;
+  margin-top: 3rem;
+  color: hsl(300, 43%, 22%);
+  text-align: center;
+  font-size: 2rem;
+}
+.social-proof__description {
+  color: hsl(303, 10%, 53%);
+  text-align: center;
+}
+
+.social-proof__ratings {
+  width: 100%;
+  margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.rating-card {
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.8rem;
+  background-color: hsl(300, 24%, 96%);
+  border-radius: 10px;
+}
+.rating-card__text {
+  color: hsl(300, 43%, 22%);
+  font-weight: 700;
+}
+
+.social-proof__testimonials {
+  width: 100%;
+  margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.testimonial-card {
+  width: 100%;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  color: hsl(300, 24%, 96%);
+  background-color: hsl(300, 43%, 22%);
+  border-radius: 8px;
+}
+.testimonial-card__header {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+.testimonial-card__avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+}
+.testimonial-card__user {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 0.3rem;
+}
+.testimonial-card__name {
+  font-weight: 700;
+}
+.testimonial-card__verified {
+  color: hsl(333, 80%, 67%);
+}
+.testimonial-card__text {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+@media screen and (min-width: 48rem) {
+  .social-proof {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas: "header ratings" "testimonials testimonials";
+  }
+  .social-proof__header {
+    grid-area: header;
+    align-items: start;
+  }
+  .social-proof__ratings {
+    grid-area: ratings;
+    margin-top: 0;
+  }
+  .social-proof__testimonials {
+    grid-area: testimonials;
+    height: 250px;
+    margin-top: 0;
+    flex-direction: row;
+    gap: 1.2rem;
+  }
+  .social-proof__title {
+    margin-top: 0;
+    font-size: 3rem;
+    text-align: left;
+  }
+  .social-proof__description {
+    text-align: left;
+  }
+  .rating-card--reviews {
+    align-self: start;
+  }
+  .rating-card--besttech {
+    align-self: end;
+  }
+  .rating-card {
+    max-width: 80%;
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+  }
+  .testimonial-card {
+    align-self: center;
+  }
+  .testimonial-card:first-child {
+    align-self: start;
+  }
+  .testimonial-card:last-child {
+    align-self: end;
+  }
+}/*# sourceMappingURL=style.css.map */
